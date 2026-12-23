@@ -13,7 +13,7 @@ on:
       - '**.mjs'
       - 'action.yaml'
       - '.github/workflows/**'
-      - '.github/jactionlint.yaml'
+      - '.github/arbitre.yaml'
       - '.github/dependabot.yml'
   pull_request:
     branches:
@@ -24,7 +24,7 @@ on:
       - '**.mjs'
       - 'action.yaml'
       - '.github/workflows/**'
-      - '.github/jactionlint.yaml'
+      - '.github/arbitre.yaml'
       - '.github/dependabot.yml'
 
 permissions:
@@ -58,6 +58,6 @@ jobs:
 
       # The image bundles shellcheck; `--pyflakes=` turns off the Python check.
       - name: Lint GitHub Actions workflows and Dependabot config
-        uses: docker://ghcr.io/jdx/jactionlint:2.0.2
+        uses: docker://ghcr.io/jdx/arbitre:3.1.0
         with:
           args: --color --pyflakes=

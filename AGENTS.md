@@ -20,7 +20,7 @@
 - `node --check src/main.mjs && node --check src/post.mjs` — one file per call, see Traps.
 - `bash tests/test-dns-check.sh` — offline, ~20s (most of it deliberate timeout cases).
 - `bash tests/test-connect-args.sh` — offline, ~1s.
-- CI also runs `checkbashisms` and `jactionlint`, which local runs usually skip.
+- CI also runs `checkbashisms` and `arbitre`, which local runs usually skip.
 
 ## Traps
 
